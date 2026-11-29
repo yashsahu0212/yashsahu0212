@@ -171,6 +171,15 @@ I am a UI/UX designer and full-stack software engineer focused on building clean
 
 <br>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yashsahu0212&theme=dark&background=00000000&border=00000000&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=EAF2EF&sideNums=EAF2EF&sideLabels=C7D8D3&dates=8FA9A4">
+    <img src="https://streak-stats.demolab.com/?user=yashsahu0212&theme=light&background=00000000&border=00000000&hide_border=true&ring=059669&fire=059669&currStreakLabel=059669&currStreakNum=12303A&sideNums=12303A&sideLabels=2F4A52&dates=587076" alt="Live Streak Telemetry">
+  </picture>
+</div>
+
+<br>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yashsahu0212&bg_color=00000000&border_color=00000000&title_color=eaf2ef&text_color=c7d8d3&icon_color=10b981">
