@@ -1,0 +1,46 @@
+name: Isometric Calendar
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/isocalendar.yml
+      - .github/scripts/generate_isocalendar.py
+
+permissions:
+  contents: write
+
+concurrency: isocalendar
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install beautifulsoup4
+
+      - name: Generate Isometric Calendar
+        run: python .github/scripts/generate_isocalendar.py
+
+      - name: Commit and push changes
+        shell: bash
+        run: |
+          git add assets/isocalendar-dark.svg assets/isocalendar-light.svg
+          if git diff --cached --quiet; then
+            echo "Isometric calendar is unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "metrics: update isometric 3D contribution calendar"
+          git push --quiet

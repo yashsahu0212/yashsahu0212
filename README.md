@@ -173,8 +173,8 @@ I am a UI/UX designer and full-stack software engineer focused on building clean
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yashsahu0212&theme=dark&background=00000000&border=00000000&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981&currStreakNum=EAF2EF&sideNums=EAF2EF&sideLabels=C7D8D3&dates=8FA9A4">
-    <img src="https://streak-stats.demolab.com/?user=yashsahu0212&theme=light&background=00000000&border=00000000&hide_border=true&ring=059669&fire=059669&currStreakLabel=059669&currStreakNum=12303A&sideNums=12303A&sideLabels=2F4A52&dates=587076" alt="Live Streak Telemetry">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/isocalendar-dark.svg">
+    <img src="assets/isocalendar-light.svg" alt="Isometric Contributions Calendar" width="495">
   </picture>
 </div>
 
