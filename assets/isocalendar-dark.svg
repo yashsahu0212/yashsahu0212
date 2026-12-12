@@ -71,37 +71,6 @@
 <g transform="translate(-0.00, 8.00)">
                   <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                 </g>
-<g transform="translate(-1.70, 8.65)">
-                      <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                      <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.35 0,1.35 z" />
-                      <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,1.35 1.7,2.35 z" />
-                    </g>
-<g transform="translate(-3.40, 9.65)">
-                      <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                      <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.35 0,1.35 z" />
-                      <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,1.35 1.7,2.35 z" />
-                    </g>
-<g transform="translate(-5.10, 10.65)">
-                      <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                      <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.35 0,1.35 z" />
-                      <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,1.35 1.7,2.35 z" />
-                    </g>
-<g transform="translate(-6.80, 12.00)">
-                  <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                </g>
-<g transform="translate(-8.50, 12.30)">
-                      <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                      <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.70 0,1.70 z" />
-                      <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,1.70 1.7,2.70 z" />
-                    </g>
-<g transform="translate(-10.20, 14.00)">
-                  <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                </g>
-</g>
-<g transform="translate(1.70, 1.00)">
-<g transform="translate(-0.00, 8.00)">
-                  <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                </g>
 <g transform="translate(-1.70, 7.96)">
                       <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                       <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,3.04 0,2.04 z" />
@@ -133,7 +102,7 @@
                       <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,1.70 1.7,2.70 z" />
                     </g>
 </g>
-<g transform="translate(3.40, 2.00)">
+<g transform="translate(1.70, 1.00)">
 <g transform="translate(-0.00, 7.30)">
                       <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                       <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.70 0,1.70 z" />
@@ -170,7 +139,7 @@
                       <path fill="#22594D" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,3.78 1.7,4.78 z" />
                     </g>
 </g>
-<g transform="translate(5.10, 3.00)">
+<g transform="translate(3.40, 2.00)">
 <g transform="translate(-0.00, 5.91)">
                       <path fill="#22594D" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                       <path fill="#22594D" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,4.09 0,3.09 z" />
@@ -207,7 +176,7 @@
                       <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,2.04 1.7,3.04 z" />
                     </g>
 </g>
-<g transform="translate(6.80, 4.00)">
+<g transform="translate(5.10, 3.00)">
 <g transform="translate(-0.00, 7.65)">
                       <path fill="#1A3D37" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                       <path fill="#1A3D37" filter="url(#b1_dark)" d="M0,1 1.7,2 1.7,2.35 0,1.35 z" />
@@ -240,7 +209,7 @@
                       <path fill="#1A3D37" filter="url(#b2_dark)" d="M1.7,2 3.4,1 3.4,2.04 1.7,3.04 z" />
                     </g>
 </g>
-<g transform="translate(8.50, 5.00)">
+<g transform="translate(6.80, 4.00)">
 <g transform="translate(-0.00, 8.00)">
                   <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                 </g>
@@ -259,6 +228,9 @@
                   <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                 </g>
 <g transform="translate(-8.50, 13.00)">
+                  <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
+                </g>
+<g transform="translate(-10.20, 14.00)">
                   <path fill="#152528" stroke="#1E363A" stroke-width="0.08" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
                 </g>
 </g>
